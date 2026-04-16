@@ -1,0 +1,13 @@
+# Python Cache
+__pycache__/
+
+# Environments
+.venv/
+venv/
+
+# IDE Settings
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
